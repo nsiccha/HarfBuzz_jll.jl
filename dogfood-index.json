@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "prepared_at": "2026-12-12T21:39:34Z",
+  "line": {
+    "repo": "nsiccha/HarfBuzz_jll.jl",
+    "ref": "dogfood",
+    "sha": "0c09f4583c81168e5862417b38e421fa537876a9"
+  },
+  "upstream": {
+    "repo": "JuliaBinaryWrappers/HarfBuzz_jll.jl",
+    "ref": "main",
+    "sha": "cf6e352dd14916a3ae36fe894c38368685bafc77"
+  },
+  "problems": [
+    {
+      "id": "native",
+      "title": "Link HarfBuzz against Glib and libffi 3.8",
+      "summary": "HarfBuzz needs matching library versions when Glib moves to libffi 3.8. The fork supplies 100.15002.1+0 for three platforms. General lists 100.15002.0+0.",
+      "role": "fix",
+      "upstream_refs": [],
+      "draft": null,
+      "fix": {
+        "originals": [
+          "0c09f4583c81168e5862417b38e421fa537876a9"
+        ],
+        "commits": []
+      },
+      "depends_on": [
+        "nsiccha/Yggdrasil#harfbuzz",
+        "nsiccha/Glib_jll.jl#native"
+      ],
+      "requires": [
+        {
+          "name": "Glib_jll",
+          "repo": "nsiccha/Glib_jll.jl",
+          "sha": "d0af959084498e49cef3e452cfc2c9bafe87adb9",
+          "why": "Matching native dependency for HarfBuzz.",
+          "build": "2.90.3+0"
+        }
+      ],
+      "validation": [
+        {
+          "base": "0c09f4583c81168e5862417b38e421fa537876a9",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load HarfBuzz_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "HarfBuzz_jll 100.15002.1+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        },
+        {
+          "base": "0c09f4583c81168e5862417b38e421fa537876a9",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load HarfBuzz_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "HarfBuzz_jll 100.15002.1+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        }
+      ]
+    }
+  ]
+}
