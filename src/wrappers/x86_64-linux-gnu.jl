@@ -6,13 +6,12 @@ using Fontconfig_jll
 using FreeType2_jll
 using Glib_jll
 using Graphite2_jll
-using Libffi_jll
 JLLWrappers.@generate_wrapper_header("HarfBuzz")
 JLLWrappers.@declare_library_product(libharfbuzz, "libharfbuzz.so.0")
 JLLWrappers.@declare_library_product(libharfbuzz_subset, "libharfbuzz-subset.so.0")
 JLLWrappers.@declare_library_product(libharfbuzz_gobject, "libharfbuzz-gobject.so.0")
 function __init__()
-    JLLWrappers.@generate_init_header(Cairo_jll, Fontconfig_jll, FreeType2_jll, Glib_jll, Graphite2_jll, Libffi_jll)
+    JLLWrappers.@generate_init_header(Cairo_jll, Fontconfig_jll, FreeType2_jll, Glib_jll, Graphite2_jll)
     JLLWrappers.@init_library_product(
         libharfbuzz,
         "lib/libharfbuzz.so",

@@ -1,11 +1,11 @@
 [[HarfBuzz]]
 arch = "aarch64"
-git-tree-sha1 = "ba094d7ffb91f6ab883230f6ac6905926fd05f12"
+git-tree-sha1 = "4b80eea1c391be65c71504c17e1ac11151944541"
 os = "macos"
 
     [[HarfBuzz.download]]
-    sha256 = "adacfd8ace063283398ae0ae2d7f5083c43b8917f46f980f7fc356a0cfdcdafa"
-    url = "https://github.com/nsiccha/HarfBuzz_jll.jl/releases/download/dogfood-HarfBuzz-v100.15002.1/HarfBuzz.v100.15002.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "4e88280017d9fc7f20cdd14d0ce02fa3796cdf21b16cf35c40b84c844ce217d8"
+    url = "https://github.com/nsiccha/HarfBuzz_jll.jl/releases/download/dogfood-HarfBuzz-v100.15002.50/HarfBuzz.v100.15002.50.aarch64-apple-darwin.tar.gz"
 [[HarfBuzz]]
 arch = "x86_64"
 git-tree-sha1 = "edc8d77615aaae2ab1de6583aa8b7b050d2aa6b8"
@@ -14,7 +14,7 @@ os = "linux"
 
     [[HarfBuzz.download]]
     sha256 = "7a37f9166f77a6a568187783f8cf50127c00098545c4f4cd0911f4fa16032e6f"
-    url = "https://github.com/nsiccha/HarfBuzz_jll.jl/releases/download/dogfood-HarfBuzz-v100.15002.1/HarfBuzz.v100.15002.1.x86_64-linux-gnu.tar.gz"
+    url = "https://github.com/nsiccha/HarfBuzz_jll.jl/releases/download/dogfood-HarfBuzz-v100.15002.50/HarfBuzz.v100.15002.50.x86_64-linux-gnu.tar.gz"
 [[HarfBuzz]]
 arch = "x86_64"
 git-tree-sha1 = "0aa6f9f456b4ebee0c03213481d36fdd3d948f79"
@@ -22,4 +22,4 @@ os = "windows"
 
     [[HarfBuzz.download]]
     sha256 = "653e97dc4e5e27b6dc4c99573482845f8c0e9e2a438a355058f48cb7a35f8dee"
-    url = "https://github.com/nsiccha/HarfBuzz_jll.jl/releases/download/dogfood-HarfBuzz-v100.15002.1/HarfBuzz.v100.15002.1.x86_64-w64-mingw32.tar.gz"
+    url = "https://github.com/nsiccha/HarfBuzz_jll.jl/releases/download/dogfood-HarfBuzz-v100.15002.50/HarfBuzz.v100.15002.50.x86_64-w64-mingw32.tar.gz"
